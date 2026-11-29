@@ -8,7 +8,7 @@ import java.util.*;
  * Author(s): Melody Wu
 */
 
-public interface MyMap<K, E> extends Iterable<KeyValuePair<K, E>>
+public interface MyMap<K extends Comparable<? super K>, E> extends Iterable<KeyValuePair<K, E>>
 {
 
   /**
