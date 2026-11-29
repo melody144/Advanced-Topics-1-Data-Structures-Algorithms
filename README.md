@@ -1,6 +1,6 @@
 # Advanced Topics 1: Data Structures & Algorithms
 
-A collection of **six Java projects** developed by **Melody Wu** for an advanced data structures and algorithms course. The programs explore recursive search, linked lists, stacks and queues, maps, balanced trees, object-oriented design, graphical interfaces, and randomized algorithms.
+A collection of **six Java projects** developed by **Yunong Melody Wu** for an advanced data structures and algorithms course. The programs explore recursive search, linked lists, stacks and queues, maps, balanced trees, object-oriented design, graphical interfaces, and randomized algorithms.
 
 Rather than relying only on Java's built-in collections, several projects implement their own data structures to practice how those structures work internally.
 
