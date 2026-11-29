@@ -9,13 +9,11 @@ Rather than relying only on Java's built-in collections, several projects implem
 | Folder | Project | Main concepts | Run command (from its folder) |
 | --- | --- | --- | --- |
 | [`Calculator/`](Calculator/) | GUI calculator | Stacks, expression parsing and validation, Java Swing | `java Main` |
-| [`Concordance/`](Concordance/) | Text concordance | Maps, doubly linked lists, AVL trees, text parsing | `java Main` * |
+| [`Concordance/`](Concordance/) | Text concordance | Maps, doubly linked lists, AVL trees, text parsing | `java Main` |
 | [`ExtremeBoggle/`](ExtremeBoggle/) | 5 × 5 Boggle solver | Recursion, backtracking, word lookup, Swing | `java BoggleGUI` |
 | [`GoFish/`](GoFish/) | Go Fish vs. computer players | Circular linked lists, object-oriented game logic | `java GoFish` |
-| [`GradeTracker/`](GradeTracker/) | Student gradebook | Inheritance, weighted averages, recursion, file persistence | `java GradeTracker` * |
+| [`GradeTracker/`](GradeTracker/) | Student gradebook | Inheritance, weighted averages, recursion, file persistence | `java GradeTracker` |
 | [`MonteCarlo/`](MonteCarlo/) | Estimating π | Random sampling, simulation | `java MonteCarlo` |
-
-\* `Concordance` and `GradeTracker` have small compilation issues in the uploaded version; see [Known compilation issues](#known-compilation-issues) below before running them.
 
 ## Requirements
 
@@ -203,30 +201,6 @@ java MonteCarlo
 ```
 
 Enter the number of random points to generate. The program prints **every generated point**, the count inside the circle, and the π estimate; start with a modest number to avoid excessive terminal output. You can choose to repeat the simulation.
-
-## Known compilation issues
-
-The original ZIP was checked with `javac` from **OpenJDK 21**. **Calculator, ExtremeBoggle, GoFish, and MonteCarlo compiled successfully.** Two projects require these small source changes; this README does not change the Java files.
-
-**Concordance:** In `Concordance/MyMap.java`, the interface declares an unconstrained key type, but `KeyValuePair` requires a comparable key. Change:
-
-```java
-public interface MyMap<K, E> extends Iterable<KeyValuePair<K, E>>
-```
-
-to:
-
-```java
-public interface MyMap<K extends Comparable<? super K>, E> extends Iterable<KeyValuePair<K, E>>
-```
-
-**GradeTracker:** Add the following import at the beginning of **both** `GradeTracker/AdvancedCourse.java` and `GradeTracker/HonorsCourse.java`:
-
-```java
-import java.util.ArrayList;
-```
-
-After making these changes, run `javac *.java` again in each folder. Both fixes were tested in separate working copies: the two projects then compiled, and their console entry points ran successfully. Other runtime scenarios and full game interactions have not been exhaustively tested.
 
 ## Notes
 
