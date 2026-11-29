@@ -211,6 +211,6 @@ Enter the number of random points to generate. The program prints **every genera
 
 ---
 
-**Author:** Melody Wu  
+**Author:** Yunong Melody Wu  
 **Language:** Java  
 **Repository:** [melody144/Advanced-Topics-1-Data-Structures-Algorithms](https://github.com/melody144/Advanced-Topics-1-Data-Structures-Algorithms)
