@@ -1,4 +1,6 @@
 // subclass of course. does all the same stuff except adds 0.5 to gpa.
+import java.util.ArrayList;
+
 class HonorsCourse extends Course{
 	public HonorsCourse(String name, String[] categories, int[] weights, ArrayList<Assessment> assessments){
 		super(name, categories, weights, assessments);
